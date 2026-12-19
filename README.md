@@ -1,3 +1,9 @@
+---
+project: local_site
+created: 2026-09-24
+related: "[[10-projects/index|index]]"
+title: Web страница локальных сервисов (README)
+---
 # local_site
 
 Корневая страница на моем веб-сервере в локальной сети.
